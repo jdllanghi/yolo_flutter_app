@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160227128456",
+    "project_id": "centro-sur-752b2",
+    "storage_bucket": "centro-sur-752b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160227128456:android:076a49f7cce2e0779edb3d",
+        "android_client_info": {
+          "package_name": "com.example.yolo_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVQk5MKTQrltKUb0kvt6QalIV9QF9BEZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
